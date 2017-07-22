@@ -1,5 +1,9 @@
 Welcome to the backupswftp wiki!
 
+
+2017-05-26:
+备份switchers的升级和补丁程序
+
 2017-05-22:
 backupsw2ftp
 备份交换机的startup-config文件，目标文件到ftp【】保存为相应文件，
