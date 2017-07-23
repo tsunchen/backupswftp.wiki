@@ -1,10 +1,15 @@
 Welcome to the backupswftp wiki!
 
+[2017-06-29]:
+backupsw-ftp
+1. bug修复：文件名乱码问题；
+2. ftp 遗漏问题修复；
 
-2017-05-26:
+
+[2017-05-26]:
 备份switchers的升级和补丁程序
 
-2017-05-22:
+[2017-05-22]:
 backupsw2ftp
 备份交换机的startup-config文件，目标文件到ftp【】保存为相应文件，
 1. 省去了打开tftp程序；
