@@ -1,5 +1,16 @@
 Welcome to the backupswftp wiki!
 
+[2017-07-29]
+1. 备份数据的改进：
+    A。 利用线程功能，运行时既不阻塞多线程运行；
+    B。 到所有线程运行结束，又可以顺利做好收尾工作；
+
+实现结果：
+All switchers' backuping completed!
+Count of Backuped is 3 
+[Finished in 9.8s]
+
+
 [2017-06-29]:
 backupsw-ftp
 1. bug修复：文件名乱码问题；
